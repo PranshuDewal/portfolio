@@ -1,0 +1,2680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pranshu Mohan Dewal | Practice Head</title>
+    <meta name="description" content="Business analysis and delivery leader with 17+ years, spanning requirements, business rules, data mapping and acceptance across regulated enterprise environments.">
+    <meta name="robots" content="noindex">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #0a0a0f;
+            --bg-secondary: #12121a;
+            --bg-tertiary: #1a1a25;
+            --text-primary: #f5f5f7;
+            --text-secondary: #a1a1aa;
+            --text-muted: #71717a;
+            --accent-blue: #60a5fa;
+            --accent-cyan: #22d3ee;
+            --accent-purple: #a78bfa;
+            --accent-gradient: linear-gradient(135deg, #60a5fa 0%, #22d3ee 50%, #a78bfa 100%);
+            --border-color: rgba(255,255,255,0.08);
+            --card-shadow: 0 4px 24px -4px rgba(0,0,0,0.5);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Background Effects */
+        .bg-grid {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+            background-size: 60px 60px;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .bg-glow {
+            position: fixed;
+            width: 600px;
+            height: 600px;
+            border-radius: 50%;
+            filter: blur(120px);
+            opacity: 0.15;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .bg-glow-1 {
+            top: -200px;
+            right: -100px;
+            background: var(--accent-blue);
+        }
+
+        .bg-glow-2 {
+            bottom: -200px;
+            left: -100px;
+            background: var(--accent-purple);
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            padding: 1.25rem 2rem;
+            background: rgba(10,10,15,0.8);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border-color);
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+        nav.scrolled {
+            padding: 0.75rem 2rem;
+        }
+
+        .nav-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            background: var(--accent-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: var(--text-primary);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent-gradient);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--text-primary);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 8rem 2rem 4rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            width: 100%;
+            display: grid;
+            grid-template-columns: 1fr 400px;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .hero-text {
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            background: var(--bg-tertiary);
+            border: 1px solid var(--border-color);
+            border-radius: 100px;
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-badge .dot {
+            width: 8px;
+            height: 8px;
+            background: #22c55e;
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 600;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+        }
+
+        h1 span {
+            background: var(--accent-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-description {
+            font-size: 1.15rem;
+            color: var(--text-secondary);
+            max-width: 600px;
+            margin-bottom: 2rem;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 3rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .stat {
+            text-align: left;
+        }
+
+        .stat-value {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            font-weight: 600;
+            background: var(--accent-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .stat-label {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.875rem 1.75rem;
+            border-radius: 8px;
+            font-size: 0.95rem;
+            font-weight: 500;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background: var(--accent-gradient);
+            color: #000;
+            border: none;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px -8px rgba(96,165,250,0.5);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--text-primary);
+            border: 1px solid var(--border-color);
+        }
+
+        .btn-secondary:hover {
+            background: var(--bg-tertiary);
+            border-color: var(--text-muted);
+        }
+
+        .hero-image {
+            position: relative;
+            animation: fadeInUp 0.8s ease-out 0.2s backwards;
+        }
+
+        .hero-image-wrapper {
+            position: relative;
+            width: 350px;
+            height: 350px;
+            margin: 0 auto;
+        }
+
+        .hero-image-bg {
+            position: absolute;
+            inset: -20px;
+            background: var(--accent-gradient);
+            border-radius: 50%;
+            opacity: 0.2;
+            filter: blur(40px);
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid var(--bg-tertiary);
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-image-placeholder {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            background: var(--bg-tertiary);
+            border: 4px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 6rem;
+            color: var(--accent-blue);
+            position: relative;
+            z-index: 1;
+        }
+
+        .floating-card {
+            position: absolute;
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 1rem;
+            box-shadow: var(--card-shadow);
+            z-index: 2;
+        }
+
+        .floating-card-1 {
+            bottom: 20px;
+            right: -30px;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        .floating-card-2 {
+            bottom: 20px;
+            left: -40px;
+            animation: float 4s ease-in-out infinite 1s;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .floating-card-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--accent-gradient);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .floating-card-title {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+        }
+
+        .floating-card-value {
+            font-size: 1rem;
+            font-weight: 600;
+        }
+
+        /* Sections */
+        section {
+            padding: 6rem 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .section-container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-label {
+            display: inline-block;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--accent-cyan);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 1rem;
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 600;
+        }
+
+        /* About Section */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .about-text p {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-highlights {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .highlight-card {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 1.5rem;
+            display: flex;
+            gap: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .highlight-card:hover {
+            transform: translateX(8px);
+            border-color: var(--accent-blue);
+        }
+
+        .highlight-icon {
+            width: 48px;
+            height: 48px;
+            background: var(--accent-gradient);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        .highlight-content h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .highlight-content p {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        /* Experience Section */
+        #experience {
+            background: var(--bg-secondary);
+        }
+
+        .timeline {
+            position: relative;
+            padding-left: 2rem;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, var(--accent-blue), var(--accent-purple));
+        }
+
+        .timeline-item {
+            position: relative;
+            padding-bottom: 3rem;
+            opacity: 0;
+            transform: translateX(-20px);
+            transition: all 0.5s ease;
+        }
+
+        .timeline-item.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -2rem;
+            top: 0.5rem;
+            width: 12px;
+            height: 12px;
+            background: var(--bg-primary);
+            border: 3px solid var(--accent-blue);
+            border-radius: 50%;
+            transform: translateX(-5px);
+        }
+
+        .timeline-date {
+            font-size: 0.85rem;
+            color: var(--accent-cyan);
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-card {
+            background: var(--bg-primary);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 1.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .timeline-card:hover {
+            border-color: var(--accent-blue);
+            box-shadow: 0 8px 40px -12px rgba(96,165,250,0.2);
+        }
+
+        .timeline-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .timeline-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+
+        .timeline-company {
+            font-size: 1rem;
+            color: var(--accent-blue);
+            margin-top: 0.25rem;
+        }
+
+        .timeline-location {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            display: flex;
+            align-items: center;
+            gap: 0.25rem;
+        }
+
+        .timeline-description {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+        }
+
+        .timeline-achievements {
+            list-style: none;
+        }
+
+        .timeline-achievements li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+
+        .timeline-achievements li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--accent-cyan);
+        }
+
+        .timeline-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+
+        .tag {
+            padding: 0.25rem 0.75rem;
+            background: var(--bg-tertiary);
+            border-radius: 100px;
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+        }
+
+        /* Skills Section */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .skill-category {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 1.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .skill-category:hover {
+            transform: translateY(-4px);
+            border-color: var(--accent-blue);
+        }
+
+        .skill-category-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .skill-category-icon {
+            width: 44px;
+            height: 44px;
+            background: var(--accent-gradient);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+        }
+
+        .skill-category-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .skill-item {
+            padding: 0.375rem 0.875rem;
+            background: var(--bg-tertiary);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            transition: all 0.3s ease;
+        }
+
+        .skill-item:hover {
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            border-color: var(--accent-blue);
+        }
+
+        /* Education Section */
+        #education {
+            background: var(--bg-secondary);
+        }
+
+        .education-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .education-card {
+            background: var(--bg-primary);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2rem;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .education-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--accent-gradient);
+        }
+
+        .education-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 40px -12px rgba(96,165,250,0.2);
+        }
+
+        .education-year {
+            font-size: 0.85rem;
+            color: var(--accent-cyan);
+            font-weight: 500;
+            margin-bottom: 0.75rem;
+        }
+
+        .education-degree {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .education-school {
+            font-size: 1rem;
+            color: var(--accent-blue);
+            margin-bottom: 0.5rem;
+        }
+
+        .education-location {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .education-badge {
+            position: absolute;
+            top: 1.5rem;
+            right: 1.5rem;
+            padding: 0.375rem 0.75rem;
+            background: var(--bg-tertiary);
+            border-radius: 100px;
+            font-size: 0.75rem;
+            color: var(--accent-cyan);
+        }
+
+        /* Certifications Section */
+        .certifications-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1rem;
+        }
+
+        .cert-card {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 1.25rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .cert-card:hover {
+            transform: translateX(4px);
+            border-color: var(--accent-blue);
+        }
+
+        .cert-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--bg-tertiary);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+            flex-shrink: 0;
+        }
+
+        .cert-info h4 {
+            font-size: 0.95rem;
+            font-weight: 500;
+            margin-bottom: 0.25rem;
+        }
+
+        .cert-info p {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        /* Awards Section */
+        #awards {
+            background: var(--bg-secondary);
+        }
+
+        .awards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .award-card {
+            background: var(--bg-primary);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 1.5rem;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .award-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--accent-blue);
+        }
+
+        .award-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--accent-gradient);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.75rem;
+            margin: 0 auto 1rem;
+        }
+
+        .award-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .award-org {
+            font-size: 0.9rem;
+            color: var(--accent-cyan);
+            margin-bottom: 0.5rem;
+        }
+
+        .award-description {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        /* Contact Section */
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .contact-text h2 {
+            margin-bottom: 1rem;
+        }
+
+        .contact-text p {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+        }
+
+        .contact-links {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .contact-link {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1rem 1.5rem;
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            text-decoration: none;
+            color: var(--text-primary);
+            transition: all 0.3s ease;
+        }
+
+        .contact-link:hover {
+            transform: translateX(8px);
+            border-color: var(--accent-blue);
+            background: var(--bg-tertiary);
+        }
+
+        .contact-link-icon {
+            width: 44px;
+            height: 44px;
+            background: var(--accent-gradient);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+        }
+
+        .contact-link-text span {
+            display: block;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        .contact-card {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+            padding: 3rem;
+            text-align: center;
+        }
+
+        .contact-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.75rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact-card p {
+            color: var(--text-secondary);
+            margin-bottom: 2rem;
+        }
+
+        /* Footer */
+        footer {
+            padding: 2rem;
+            border-top: 1px solid var(--border-color);
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        footer p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: var(--accent-blue);
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* Projects/Portfolio Section */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 2rem;
+        }
+
+        .project-card {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--accent-blue);
+        }
+
+        .project-header {
+            padding: 2rem;
+            background: var(--bg-tertiary);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .project-icon {
+            width: 56px;
+            height: 56px;
+            background: var(--accent-gradient);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.75rem;
+            margin-bottom: 1rem;
+        }
+
+        .project-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .project-subtitle {
+            font-size: 0.9rem;
+            color: var(--accent-cyan);
+        }
+
+        .project-body {
+            padding: 1.5rem 2rem;
+        }
+
+        .project-description {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+        }
+
+        .project-metrics {
+            display: flex;
+            gap: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .metric {
+            text-align: left;
+        }
+
+        .metric-value {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--accent-blue);
+        }
+
+        .metric-label {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+        }
+
+        .project-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--accent-cyan);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: gap 0.3s ease;
+        }
+
+        .project-link:hover {
+            gap: 0.75rem;
+        }
+
+        /* Mobile Menu */
+        .mobile-nav {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: var(--bg-primary);
+            z-index: 999;
+            padding: 6rem 2rem 2rem;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .mobile-nav.active {
+            display: flex;
+        }
+
+        .mobile-nav a {
+            display: block;
+            padding: 1rem;
+            color: var(--text-primary);
+            text-decoration: none;
+            font-size: 1.25rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-stats {
+                justify-content: center;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .hero-image {
+                order: -1;
+            }
+
+            .hero-image-wrapper {
+                width: 280px;
+                height: 280px;
+            }
+
+            .floating-card {
+                display: none;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            section {
+                padding: 4rem 1rem;
+            }
+
+            .hero {
+                padding: 6rem 1rem 3rem;
+            }
+
+            .hero-stats {
+                flex-wrap: wrap;
+                gap: 1.5rem;
+            }
+
+            .stat-value {
+                font-size: 2rem;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .education-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Scroll animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Cookie Consent Banner */
+        .cookie-consent {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: var(--bg-secondary);
+            border-top: 1px solid var(--border-color);
+            padding: 1.5rem 2rem;
+            z-index: 10000;
+            transform: translateY(100%);
+            transition: transform 0.4s ease;
+            box-shadow: 0 -4px 30px rgba(0,0,0,0.3);
+        }
+
+        .cookie-consent.visible {
+            transform: translateY(0);
+        }
+
+        .cookie-consent-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .cookie-consent-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 2rem;
+        }
+
+        .cookie-consent-text {
+            flex: 1;
+        }
+
+        .cookie-consent-text h3 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .cookie-consent-text p {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            line-height: 1.5;
+        }
+
+        .cookie-consent-text a {
+            color: var(--accent-cyan);
+            text-decoration: underline;
+            cursor: pointer;
+        }
+
+        .cookie-consent-buttons {
+            display: flex;
+            gap: 0.75rem;
+            flex-shrink: 0;
+            align-items: center;
+        }
+
+        .cookie-btn {
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: none;
+        }
+
+        .cookie-btn-accept {
+            background: var(--accent-gradient);
+            color: #000;
+        }
+
+        .cookie-btn-accept:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 20px -4px rgba(96,165,250,0.5);
+        }
+
+        .cookie-btn-decline {
+            background: transparent;
+            color: var(--text-primary);
+            border: 1px solid var(--border-color);
+        }
+
+        .cookie-btn-decline:hover {
+            background: var(--bg-tertiary);
+            border-color: var(--text-muted);
+        }
+
+        .cookie-btn-settings {
+            background: transparent;
+            color: var(--accent-cyan);
+            padding: 0.75rem 1rem;
+        }
+
+        .cookie-btn-settings:hover {
+            text-decoration: underline;
+        }
+
+        /* Privacy Modal */
+        .privacy-modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.8);
+            z-index: 10001;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .privacy-modal-overlay.visible {
+            display: flex;
+        }
+
+        .privacy-modal {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            max-width: 700px;
+            width: 100%;
+            max-height: 80vh;
+            overflow-y: auto;
+            position: relative;
+        }
+
+        .privacy-modal-header {
+            padding: 1.5rem 2rem;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            background: var(--bg-secondary);
+            z-index: 1;
+        }
+
+        .privacy-modal-header h2 {
+            font-size: 1.5rem;
+        }
+
+        .privacy-modal-close {
+            background: none;
+            border: none;
+            color: var(--text-secondary);
+            font-size: 1.5rem;
+            cursor: pointer;
+            padding: 0.5rem;
+            line-height: 1;
+        }
+
+        .privacy-modal-close:hover {
+            color: var(--text-primary);
+        }
+
+        .privacy-modal-body {
+            padding: 2rem;
+        }
+
+        .privacy-modal-body h3 {
+            font-size: 1.1rem;
+            margin: 1.5rem 0 0.75rem;
+            color: var(--accent-cyan);
+        }
+
+        .privacy-modal-body h3:first-child {
+            margin-top: 0;
+        }
+
+        .privacy-modal-body p, .privacy-modal-body ul {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+
+        .privacy-modal-body ul {
+            padding-left: 1.5rem;
+        }
+
+        .privacy-modal-body li {
+            margin-bottom: 0.5rem;
+        }
+
+        .privacy-toggle {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem;
+            background: var(--bg-tertiary);
+            border-radius: 8px;
+            margin: 1rem 0;
+        }
+
+        .privacy-toggle-info h4 {
+            font-size: 1rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .privacy-toggle-info p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin: 0;
+        }
+
+        .toggle-switch {
+            position: relative;
+            width: 50px;
+            height: 26px;
+        }
+
+        .toggle-switch input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+
+        .toggle-slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: var(--bg-primary);
+            border: 1px solid var(--border-color);
+            border-radius: 26px;
+            transition: 0.3s;
+        }
+
+        .toggle-slider:before {
+            position: absolute;
+            content: "";
+            height: 18px;
+            width: 18px;
+            left: 3px;
+            bottom: 3px;
+            background: var(--text-muted);
+            border-radius: 50%;
+            transition: 0.3s;
+        }
+
+        .toggle-switch input:checked + .toggle-slider {
+            background: var(--accent-blue);
+            border-color: var(--accent-blue);
+        }
+
+        .toggle-switch input:checked + .toggle-slider:before {
+            transform: translateX(24px);
+            background: white;
+        }
+
+        .toggle-switch input:disabled + .toggle-slider {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .privacy-modal-footer {
+            padding: 1.5rem 2rem;
+            border-top: 1px solid var(--border-color);
+            display: flex;
+            justify-content: flex-end;
+            gap: 1rem;
+            position: sticky;
+            bottom: 0;
+            background: var(--bg-secondary);
+        }
+
+        /* Privacy Settings Link */
+        .privacy-settings-link {
+            color: var(--text-muted);
+            cursor: pointer;
+            font-size: 0.9rem;
+            margin-left: 1rem;
+        }
+
+        .privacy-settings-link:hover {
+            color: var(--accent-cyan);
+        }
+
+        @media (max-width: 768px) {
+            .cookie-consent {
+                padding: 1rem;
+            }
+
+            .cookie-consent-content {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .cookie-consent-buttons {
+                flex-wrap: wrap;
+                width: 100%;
+            }
+
+            .cookie-btn-accept, .cookie-btn-decline {
+                flex: 1;
+                min-width: 120px;
+            }
+
+            .privacy-modal {
+                max-height: 90vh;
+            }
+
+            .privacy-modal-body {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Background effects -->
+    <div class="bg-grid"></div>
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <!-- Cookie Consent Banner (Quebec Law 25 Compliant) -->
+    <div class="cookie-consent" id="cookieConsent">
+        <div class="cookie-consent-container">
+            <div class="cookie-consent-content">
+                <div class="cookie-consent-text">
+                    <h3>🍪 Your Privacy Matters</h3>
+                    <p>
+                        This website uses Google Analytics to understand how visitors interact with my portfolio.
+                        In compliance with Quebec's <strong>Law 25</strong> (Act respecting the protection of personal information),
+                        I require your explicit consent before collecting any data.
+                        <a onclick="openPrivacyModal()">Learn more about what data is collected</a>.
+                    </p>
+                </div>
+                <div class="cookie-consent-buttons">
+                    <button class="cookie-btn cookie-btn-settings" onclick="openPrivacyModal()">Privacy Settings</button>
+                    <button class="cookie-btn cookie-btn-decline" onclick="declineConsent()">Decline</button>
+                    <button class="cookie-btn cookie-btn-accept" onclick="acceptConsent()">Accept Analytics</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Privacy Policy Modal (Quebec Law 25 Compliant) -->
+    <div class="privacy-modal-overlay" id="privacyModal">
+        <div class="privacy-modal">
+            <div class="privacy-modal-header">
+                <h2>Privacy & Cookie Settings</h2>
+                <button class="privacy-modal-close" onclick="closePrivacyModal()">&times;</button>
+            </div>
+            <div class="privacy-modal-body">
+                <h3>About This Notice</h3>
+                <p>
+                    This privacy notice is provided in compliance with Quebec's <strong>Law 25</strong>
+                    (Act to modernize legislative provisions as regards the protection of personal information).
+                    As a Quebec resident, I am committed to respecting your privacy rights and ensuring transparency
+                    about how your personal information may be collected when you visit this website.
+                </p>
+
+                <h3>Contact for Privacy Requests</h3>
+                <p>
+                    To exercise your privacy rights (data access, deletion, or to withdraw consent),
+                    please use the contact information provided in the <a href="#contact" onclick="closePrivacyModal()" style="color: var(--accent-cyan);">Contact section</a> of this website.
+                </p>
+
+                <h3>What Information Is Collected</h3>
+                <p>If you consent to analytics, Google Analytics 4 may collect:</p>
+                <ul>
+                    <li><strong>Device information:</strong> Browser type, operating system, screen resolution</li>
+                    <li><strong>Usage data:</strong> Pages visited, time spent on pages, scroll depth</li>
+                    <li><strong>Approximate location:</strong> Country and city (based on IP address, which is anonymized)</li>
+                    <li><strong>Referral source:</strong> How you found this website</li>
+                    <li><strong>Session information:</strong> New vs. returning visitor status</li>
+                </ul>
+                <p>
+                    <strong>Important:</strong> IP addresses are anonymized, and no personally identifiable information
+                    (such as your name, email, or exact location) is collected without your explicit action
+                    (e.g., contacting me directly).
+                </p>
+
+                <h3>Purpose of Data Collection</h3>
+                <p>Analytics data is used solely to:</p>
+                <ul>
+                    <li>Understand which sections of my portfolio are most viewed</li>
+                    <li>Improve the website's content and user experience</li>
+                    <li>Identify technical issues or broken links</li>
+                </ul>
+
+                <h3>Your Rights Under Law 25</h3>
+                <p>You have the right to:</p>
+                <ul>
+                    <li><strong>Refuse consent:</strong> Analytics will not be enabled without your explicit permission</li>
+                    <li><strong>Withdraw consent:</strong> You can change your preferences at any time using the "Privacy Settings" link</li>
+                    <li><strong>Access your data:</strong> Request information about what data may have been collected</li>
+                    <li><strong>Request deletion:</strong> Ask for your data to be removed</li>
+                </ul>
+                <p>
+                    To exercise any of these rights, please use the <a href="#contact" onclick="closePrivacyModal()" style="color: var(--accent-cyan);">Contact section</a> of this website.
+                </p>
+
+                <h3>Data Retention & Third Parties</h3>
+                <p>
+                    Analytics data is processed by Google LLC under their
+                    <a href="https://policies.google.com/privacy" target="_blank" style="color: var(--accent-cyan);">Privacy Policy</a>.
+                    Data is retained for 14 months and may be transferred to servers outside Canada.
+                    I do not sell, share, or transfer your personal information to any other third parties.
+                </p>
+
+                <h3>Cookie Settings</h3>
+                <div class="privacy-toggle">
+                    <div class="privacy-toggle-info">
+                        <h4>Essential Cookies</h4>
+                        <p>Required for the website to function. Stores your consent preference only.</p>
+                    </div>
+                    <label class="toggle-switch">
+                        <input type="checkbox" checked disabled>
+                        <span class="toggle-slider"></span>
+                    </label>
+                </div>
+                <div class="privacy-toggle">
+                    <div class="privacy-toggle-info">
+                        <h4>Analytics Cookies (Google Analytics)</h4>
+                        <p>Help me understand how visitors use this website to improve content.</p>
+                    </div>
+                    <label class="toggle-switch">
+                        <input type="checkbox" id="analyticsToggle">
+                        <span class="toggle-slider"></span>
+                    </label>
+                </div>
+            </div>
+            <div class="privacy-modal-footer">
+                <button class="cookie-btn cookie-btn-decline" onclick="declineConsent(); closePrivacyModal();">Decline All</button>
+                <button class="cookie-btn cookie-btn-accept" onclick="savePreferences()">Save Preferences</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-content">
+            <div class="nav-logo">PMD</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Portfolio</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav" id="mobileNav">
+        <a href="#about" onclick="closeMobileMenu()">About</a>
+        <a href="#experience" onclick="closeMobileMenu()">Experience</a>
+        <a href="#projects" onclick="closeMobileMenu()">Portfolio</a>
+        <a href="#skills" onclick="closeMobileMenu()">Skills</a>
+        <a href="#education" onclick="closeMobileMenu()">Education</a>
+        <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-badge">
+                    <span class="dot"></span>
+                    Practice Head at Medavie
+                </div>
+                <h1>Pranshu Mohan <span>Dewal</span></h1>
+                <p class="hero-description">
+                    Experienced business analysis and delivery leader with 17+ years translating business needs into requirements, functional specifications and integration designs across ERP, insurance, claims, AdTech and other enterprise environments.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-value">17+</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">~1,000</div>
+                        <div class="stat-label">Requirements Translated</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">5</div>
+                        <div class="stat-label">Analysts Led</div>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">
+                        <span>Get in Touch</span>
+                        <span>→</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/pranshu-dewal-iima" target="_blank" class="btn btn-secondary">
+                        <span>LinkedIn Profile</span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-bg"></div>
+                    <img src="../profile.jpg" alt="Pranshu Mohan Dewal">
+                    <div class="floating-card floating-card-1">
+                        <div class="floating-card-icon">🎯</div>
+                        <div class="floating-card-title">Medavie</div>
+                        <div class="floating-card-value">Practice Head</div>
+                    </div>
+                    <div class="floating-card floating-card-2">
+                        <div class="floating-card-icon">🎓</div>
+                        <div class="floating-card-title">Education</div>
+                        <div class="floating-card-value">IIM-A & ESSEC</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-label">About Me</span>
+                <h2>Business Analysis and Requirements Leadership</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Experienced in authoring BRDs, functional specifications, business rules, process flows and testable acceptance criteria, and in directing traceability and acceptance through cutover.</p>
+                    <p>Proven record of leading distributed analyst teams and aligning business users, architects and engineering teams on requirements, priorities and decision rights. Currently Practice Head at a regulated Canadian health benefits organization, leading enterprise intake and demand-to-delivery governance.</p>
+                    <p>MBA from IIM-Ahmedabad (Global rank 61), with an exchange term at ESSEC Business School, Paris. Canadian Citizen based in Laval, Quebec.</p>
+                </div>
+                <div class="about-highlights">
+                    <div class="highlight-card">
+                        <div class="highlight-icon">📝</div>
+                        <div class="highlight-content">
+                            <h3>Requirements Leadership</h3>
+                            <p>Translated ~1,000 requirements into business rules and integration backlogs with 95% timely, accurate delivery</p>
+                        </div>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon">🔗</div>
+                        <div class="highlight-content">
+                            <h3>Data Integrity</h3>
+                            <p>Led conversion of 17 years of insurance claims data with 100% data integrity</p>
+                        </div>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon">🤖</div>
+                        <div class="highlight-content">
+                            <h3>AI-Assisted Analysis</h3>
+                            <p>Established a framework that traces AI-assisted findings to source evidence before they inform design</p>
+                        </div>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon">🎯</div>
+                        <div class="highlight-content">
+                            <h3>Executive Partnership</h3>
+                            <p>Trusted partner to Boards, CEOs, Chairmen and senior executives since 2014</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-label">Career Journey</span>
+                <h2>Professional Experience</h2>
+            </div>
+            <div class="timeline">
+                <!-- Medavie -->
+                <div class="timeline-item">
+                    <div class="timeline-date">Mar 2026 – Present</div>
+                    <div class="timeline-card">
+                        <div class="timeline-header">
+                            <div>
+                                <div class="timeline-title">Practice Head – Enterprise IT Demand</div>
+                                <div class="timeline-company">Medavie Inc.</div>
+                            </div>
+                            <div class="timeline-location">📍 Montreal</div>
+                        </div>
+                        <p class="timeline-description">Mandated to establish enterprise IT demand-to-delivery governance across ~44 concurrent initiatives and nine business segments.</p>
+                        <ul class="timeline-achievements">
+                            <li>Elevated readiness of Finance requirements for an ERP modernization, strengthening BRDs across process and system boundaries, controls, exceptions, integrations and traceability</li>
+                            <li>Recover business rules, data mappings and dependencies from legacy services through AI-assisted reverse-engineering, reconciling them with solution designs</li>
+                            <li>Established a reusable framework for AI-assisted analysis, with findings traced to source evidence and classified as confirmed, inferred or open</li>
+                            <li>Govern enterprise intake triage and routing, translating business demand into structured estimation, prioritization and assignment</li>
+                            <li>Lead a practice of eight, setting its strategy, maturity roadmap and delivery standards</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Requirements</span>
+                            <span class="tag">Business Rules</span>
+                            <span class="tag">AI-Assisted Analysis</span>
+                            <span class="tag">Intake Triage</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tech Mahindra - energy -->
+                <div class="timeline-item">
+                    <div class="timeline-date">Jan 2024 – Mar 2026</div>
+                    <div class="timeline-card">
+                        <div class="timeline-header">
+                            <div>
+                                <div class="timeline-title">Senior Team Lead</div>
+                                <div class="timeline-company">Tech Mahindra | Major North American Energy Company</div>
+                            </div>
+                            <div class="timeline-location">📍 Montreal</div>
+                        </div>
+                        <p class="timeline-description">Supported the Chief of Staff in program governance, portfolio planning and technology strategy across C$300M+ multi-vendor technology portfolios.</p>
+                        <ul class="timeline-achievements">
+                            <li>Led conversion of 17 years of insurance claims data, maintaining a 10-year transaction history with 100% data integrity</li>
+                            <li>Led data governance and data management strategy for the 35 migrated applications, improving data validation and documentation traceability</li>
+                            <li>Achieved a 98% pre-cutover pass rate through SIT/UAT traceability and exit criteria</li>
+                            <li>Directed SAP-to-Oracle Finance integration; processing time improved ~25% and DSO fell ~15%</li>
+                            <li>Drove the executive reporting cadence, contributing to a 70% increase in client satisfaction</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Data Governance</span>
+                            <span class="tag">Data Conversion</span>
+                            <span class="tag">UAT</span>
+                            <span class="tag">Oracle Finance</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tech Mahindra - railway -->
+                <div class="timeline-item">
+                    <div class="timeline-date">Jan 2023 – Jan 2024</div>
+                    <div class="timeline-card">
+                        <div class="timeline-header">
+                            <div>
+                                <div class="timeline-title">Senior Project Manager</div>
+                                <div class="timeline-company">Tech Mahindra | Canada's Largest Freight Railway</div>
+                            </div>
+                            <div class="timeline-location">📍 Montreal</div>
+                        </div>
+                        <p class="timeline-description">Led a cloud transformation program re-platforming a legacy fuel-optimization application into event-driven microservices, targeting C$30M monthly in fuel cost savings.</p>
+                        <ul class="timeline-achievements">
+                            <li>Translated ~1,000 requirements into business rules and integration backlogs with 95% timely, accurate delivery</li>
+                            <li>Led two onsite and three offshore analysts in documenting business needs and technical specifications</li>
+                            <li>Led development of parameterized business rules and decision tables that drive the core algorithm logic</li>
+                            <li>Led a 25-person offshore QA team to 100% coverage of critical requirements</li>
+                            <li>Increased test automation from 5% to 20% through reusable tests and build integration</li>
+                            <li>Analyzed complex operational datasets using SQL, Hue/Hadoop and Power BI to identify performance patterns</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Business Rules</span>
+                            <span class="tag">REST/SOAP APIs</span>
+                            <span class="tag">Traceability</span>
+                            <span class="tag">SQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Samsung Ads -->
+                <div class="timeline-item">
+                    <div class="timeline-date">Jul 2022 – Jan 2023</div>
+                    <div class="timeline-card">
+                        <div class="timeline-header">
+                            <div>
+                                <div class="timeline-title">Manager – Global Platform Services</div>
+                                <div class="timeline-company">Samsung Ads</div>
+                            </div>
+                            <div class="timeline-location">📍 Montreal</div>
+                        </div>
+                        <p class="timeline-description">Owned the project charter, product design and technical solutioning for feature updates on Samsung's proprietary advertising platform, powered by Automatic Content Recognition data.</p>
+                        <ul class="timeline-achievements">
+                            <li>Translated customer and super-user feedback into prioritized enhancements and release roadmaps</li>
+                            <li>Improved feature adoption 30% through SQL and Python analysis of platform usage, A/B testing and feature prioritization</li>
+                            <li>Increased QPS 5% by aligning sales and inventory forecasts with platform requirements</li>
+                            <li>Automated Jira workflows, reducing average resolution time by two person-days across 500+ monthly tickets</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">User Feedback</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">A/B Testing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Panoply -->
+                <div class="timeline-item">
+                    <div class="timeline-date">Jun 2021 – Jul 2022</div>
+                    <div class="timeline-card">
+                        <div class="timeline-header">
+                            <div>
+                                <div class="timeline-title">Principal Product Manager | AdOps Technical Lead</div>
+                                <div class="timeline-company">Panoply Media Innovation | Altavia.Cloudraker</div>
+                            </div>
+                            <div class="timeline-location">📍 Montreal</div>
+                        </div>
+                        <p class="timeline-description">Directed the B2B analytics product portfolio, developing and delivering client reporting solutions, and managed AdTech operations.</p>
+                        <ul class="timeline-achievements">
+                            <li>Launched client analytics and reporting products on Salesforce Datorama, from requirements and proof of concept through API ingestion and dashboards</li>
+                            <li>Reduced reporting turnaround from 24 hours to two hours and improved data accuracy 30%</li>
+                            <li>Upsold C$15M in contracts by expanding client reporting engagements</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Client Requirements</span>
+                            <span class="tag">Salesforce Datorama</span>
+                            <span class="tag">Reporting</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fulfillment IQ -->
+                <div class="timeline-item">
+                    <div class="timeline-date">Oct 2020 – Jun 2021</div>
+                    <div class="timeline-card">
+                        <div class="timeline-header">
+                            <div>
+                                <div class="timeline-title">Strategic Consultant – Business Transformation</div>
+                                <div class="timeline-company">Fulfillment IQ</div>
+                            </div>
+                            <div class="timeline-location">📍 Toronto</div>
+                        </div>
+                        <p class="timeline-description">Led business transformation engagements, advising the CMO on paid media strategy and agency operations and reporting directly to the CEO of client Maison Battat.</p>
+                        <ul class="timeline-achievements">
+                            <li>Led HubSpot CRM integration, turning sales-process needs into workflows, data fields and dashboards</li>
+                            <li>Led digital transformation for 700+ SKUs across 10 countries and US$15M in annual sales</li>
+                            <li>Grew monthly ad revenue from ~C$300K across two clients to ~C$500K across five within three months</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">HubSpot CRM</span>
+                            <span class="tag">Process Workflows</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AccesRail -->
+                <div class="timeline-item">
+                    <div class="timeline-date">Apr 2019 – Jul 2020</div>
+                    <div class="timeline-card">
+                        <div class="timeline-header">
+                            <div>
+                                <div class="timeline-title">Program Manager – Corporate | Strategic Initiatives</div>
+                                <div class="timeline-company">AccesRail</div>
+                            </div>
+                            <div class="timeline-location">📍 Montreal</div>
+                        </div>
+                        <p class="timeline-description">Strategic Consultant to the Chairman's Office, leading product roadmaps and technical solutions for B2B rail and airline distribution platforms.</p>
+                        <ul class="timeline-achievements">
+                            <li>Improved conversion 17% YoY within six months through conversion-path, user-journey and audience analysis</li>
+                            <li>Used data mining and RFP assessment to guide partner selection and expansion across Asia, Europe and the US</li>
+                            <li>Governed the roadmap for 19 product lines across rail and airline distribution platforms</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">User-Journey Analysis</span>
+                            <span class="tag">RFP Assessment</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Manna -->
+                <div class="timeline-item">
+                    <div class="timeline-date">Apr 2017 – Jan 2019</div>
+                    <div class="timeline-card">
+                        <div class="timeline-header">
+                            <div>
+                                <div class="timeline-title">Strategic Business Consultant | Head of Country Operations</div>
+                                <div class="timeline-company">Manna Irrigation Intelligence | Rivulis</div>
+                            </div>
+                            <div class="timeline-location">📍 Pune, India</div>
+                        </div>
+                        <p class="timeline-description">Led country operations and product adoption for a mobile SaaS decision-support platform built on satellite imagery, hyper-local weather and GIS data.</p>
+                        <ul class="timeline-achievements">
+                            <li>Improved product documentation from user feedback, reducing support queries 70%</li>
+                            <li>Analyzed product financials and total cost of ownership, reducing operating costs 10%</li>
+                            <li>Led country product strategy and technology rollout, achieving 150% of the 2018 H1 revenue target</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">User Feedback</span>
+                            <span class="tag">Cost Analysis</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Earlier roles summary -->
+                <div class="timeline-item">
+                    <div class="timeline-date">2007 – 2017</div>
+                    <div class="timeline-card">
+                        <div class="timeline-header">
+                            <div>
+                                <div class="timeline-title">Earlier Leadership Roles</div>
+                                <div class="timeline-company">Kirloskar Oil Engines | DuPont | Tata Motors | Mahindra &amp; Mahindra</div>
+                            </div>
+                            <div class="timeline-location">📍 India</div>
+                        </div>
+                        <p class="timeline-description">Progressed from Territory Manager to Strategic Business Consultant across manufacturing, agriculture and automotive.</p>
+                        <ul class="timeline-achievements">
+                            <li>Segmented 30K+ distributors through cluster analysis at DuPont, saving more than C$50K in monthly marketing costs</li>
+                            <li>Analyzed the customer service business at Kirloskar and implemented Board-approved service KPIs and operating improvements</li>
+                            <li>Led Board-sponsored go-to-market initiatives at Kirloskar, establishing C$6.9M in sustainable annual revenue in the first year of Phase II</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Cluster Analysis</span>
+                            <span class="tag">Service KPIs</span>
+                            <span class="tag">GTM Strategy</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio/Projects Section -->
+    <section id="projects">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-label">Portfolio</span>
+                <h2>Featured Work</h2>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">🚂</div>
+                        <div class="project-title">Cloud Transformation & Fuel Optimization</div>
+                        <div class="project-subtitle">Canada's Largest Freight Railway</div>
+                    </div>
+                    <div class="project-body">
+                        <p class="project-description">
+                            Led the re-platforming of a legacy fuel-optimization application into event-driven
+                            microservices for a rail network of ~20,000 route-miles.
+                        </p>
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <div class="metric-value">C$30M</div>
+                                <div class="metric-label">Monthly Savings Targeted</div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-value">~1,000</div>
+                                <div class="metric-label">Requirements</div>
+                            </div>
+                        </div>
+                        <a href="#contact" class="project-link">
+                            Request Details →
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">🤖</div>
+                        <div class="project-title">Smart Intake Prototype</div>
+                        <div class="project-subtitle">Independent Side Project</div>
+                    </div>
+                    <div class="project-body">
+                        <p class="project-description">
+                            Designed and built an interactive human-in-the-loop workflow prototype for AI-assisted
+                            case intake, with document-data extraction, confidence scoring, exception handling
+                            and analyst review.
+                        </p>
+                        <a href="https://pranshudewal.github.io/smart-intake-prototype/" target="_blank" class="project-link">
+                            Live Demo →
+                        </a>
+                        <a href="https://github.com/PranshuDewal/smart-intake-prototype" target="_blank" class="project-link" style="margin-left: 1.5rem;">
+                            View Code →
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">📊</div>
+                        <div class="project-title">Analytics & Dashboarding at Scale</div>
+                        <div class="project-subtitle">Samsung Ads | Panoply Media</div>
+                    </div>
+                    <div class="project-body">
+                        <p class="project-description">
+                            Launched client analytics and reporting products at Panoply, and used platform-usage
+                            analysis and A/B testing at Samsung Ads to lift feature adoption.
+                        </p>
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <div class="metric-value">24h → 2h</div>
+                                <div class="metric-label">Reporting Time</div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-value">30%</div>
+                                <div class="metric-label">Feature Adoption Lift</div>
+                            </div>
+                        </div>
+                        <a href="https://github.com/PranshuDewal/analytics-and-reporting-platforms" target="_blank" class="project-link">
+                            View Case Study →
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">🏢</div>
+                        <div class="project-title">Enterprise Platform Delivery</div>
+                        <div class="project-subtitle">Major North American Energy Company</div>
+                    </div>
+                    <div class="project-body">
+                        <p class="project-description">
+                            Led charter, roadmap and stage-gate delivery for 35 enterprise application migrations,
+                            including data governance, ERP integration and cutover readiness.
+                        </p>
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <div class="metric-value">C$300M+</div>
+                                <div class="metric-label">Portfolio Scale</div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-value">98%</div>
+                                <div class="metric-label">Pre-Cutover Pass Rate</div>
+                            </div>
+                        </div>
+                        <a href="https://github.com/PranshuDewal/enterprise-platform-delivery" target="_blank" class="project-link">
+                            View Case Study →
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">🌾</div>
+                        <div class="project-title">AI-Powered Decision Support</div>
+                        <div class="project-subtitle">Manna Irrigation Intelligence</div>
+                    </div>
+                    <div class="project-body">
+                        <p class="project-description">
+                            Led country rollout of a mobile SaaS platform combining satellite imagery, hyper-local
+                            weather and GIS data to support irrigation decisions.
+                        </p>
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <div class="metric-value">150%</div>
+                                <div class="metric-label">Of H1 2018 Revenue Target</div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-value">US$50K</div>
+                                <div class="metric-label">Saved on Mobile App</div>
+                            </div>
+                        </div>
+                        <a href="#contact" class="project-link">
+                            Request Details →
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-label">Expertise</span>
+                <h2>Skills & Technologies</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon">📝</div>
+                        <div class="skill-category-title">Business Analysis</div>
+                    </div>
+                    <div class="skill-list">
+                        <span class="skill-item">Discovery Workshops</span>
+                        <span class="skill-item">BRDs &amp; Functional Specs</span>
+                        <span class="skill-item">User Stories &amp; Acceptance Criteria</span>
+                        <span class="skill-item">Business Rules &amp; Decision Tables</span>
+                        <span class="skill-item">BPMN Process Modelling</span>
+                        <span class="skill-item">Requirements Traceability</span>
+                        <span class="skill-item">Impact Analysis</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon">🔗</div>
+                        <div class="skill-category-title">Data &amp; Integration Analysis</div>
+                    </div>
+                    <div class="skill-list">
+                        <span class="skill-item">Source-to-Target Mapping</span>
+                        <span class="skill-item">Data Validation &amp; Reconciliation</span>
+                        <span class="skill-item">Data Lineage</span>
+                        <span class="skill-item">REST / SOAP APIs</span>
+                        <span class="skill-item">Interface Requirements</span>
+                        <span class="skill-item">Data Governance</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon">📊</div>
+                        <div class="skill-category-title">Data &amp; Reporting</div>
+                    </div>
+                    <div class="skill-list">
+                        <span class="skill-item">SQL</span>
+                        <span class="skill-item">Snowflake</span>
+                        <span class="skill-item">Power BI</span>
+                        <span class="skill-item">Tableau</span>
+                        <span class="skill-item">Salesforce Datorama</span>
+                        <span class="skill-item">Executive Dashboards</span>
+                        <span class="skill-item">Data Governance</span>
+                        <span class="skill-item">SAS</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon">✅</div>
+                        <div class="skill-category-title">Quality &amp; Acceptance</div>
+                    </div>
+                    <div class="skill-list">
+                        <span class="skill-item">SIT / UAT Planning</span>
+                        <span class="skill-item">ADO Test Plans</span>
+                        <span class="skill-item">Exit Criteria</span>
+                        <span class="skill-item">Defect Triage</span>
+                        <span class="skill-item">Test Automation</span>
+                        <span class="skill-item">Postman</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon">🔗</div>
+                        <div class="skill-category-title">ERP, CRM &amp; Automation</div>
+                    </div>
+                    <div class="skill-list">
+                        <span class="skill-item">SAP AR/PM</span>
+                        <span class="skill-item">Oracle Finance</span>
+                        <span class="skill-item">Invoice-to-Cash</span>
+                        <span class="skill-item">Salesforce 360</span>
+                        <span class="skill-item">HubSpot</span>
+                        <span class="skill-item">ServiceNow</span>
+                        <span class="skill-item">Workday</span>
+                        <span class="skill-item">PEGA</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon">🛠️</div>
+                        <div class="skill-category-title">Tools &amp; Platforms</div>
+                    </div>
+                    <div class="skill-list">
+                        <span class="skill-item">JIRA</span>
+                        <span class="skill-item">Confluence</span>
+                        <span class="skill-item">ProductBoard</span>
+                        <span class="skill-item">Figma</span>
+                        <span class="skill-item">Lucidchart</span>
+                        <span class="skill-item">MS Visio</span>
+                        <span class="skill-item">MS Project</span>
+                        <span class="skill-item">IBM DOORS</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-label">Education</span>
+                <h2>Academic Background</h2>
+            </div>
+            <div class="education-grid">
+                <div class="education-card">
+                    <div class="education-badge">Global Rank #61</div>
+                    <div class="education-year">2012 – 2014</div>
+                    <div class="education-degree">MBA (PGDM)</div>
+                    <div class="education-school">Indian Institute of Management, Ahmedabad</div>
+                    <div class="education-location">India</div>
+                </div>
+
+                <div class="education-card">
+                    <div class="education-badge">Exchange Program</div>
+                    <div class="education-year">Sep – Dec 2013</div>
+                    <div class="education-degree">PGDM</div>
+                    <div class="education-school">ESSEC Business School</div>
+                    <div class="education-location">Paris, France</div>
+                </div>
+
+                <div class="education-card">
+                    <div class="education-year">2003 – 2007</div>
+                    <div class="education-degree">B.Tech</div>
+                    <div class="education-school">College of Technology, GBPUAT</div>
+                    <div class="education-location">India</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-label">Credentials</span>
+                <h2>Certifications</h2>
+            </div>
+            <div class="certifications-grid">
+                <div class="cert-card">
+                    <div class="cert-icon">📜</div>
+                    <div class="cert-info">
+                        <h4>Scrum Master Certification</h4>
+                        <p>Tech Mahindra • Feb 2024</p>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">📜</div>
+                    <div class="cert-info">
+                        <h4>DevOps Essentials</h4>
+                        <p>Udemy • Feb 2024</p>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">📜</div>
+                    <div class="cert-info">
+                        <h4>Product Roadmapping (PRC)™</h4>
+                        <p>ProductBoard • Sep 2023</p>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">📜</div>
+                    <div class="cert-info">
+                        <h4>Apache Kafka Fundamentals</h4>
+                        <p>Udemy • Jun 2022</p>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">📜</div>
+                    <div class="cert-info">
+                        <h4>Datorama Admin - Advanced</h4>
+                        <p>Salesforce • Oct 2021</p>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">📜</div>
+                    <div class="cert-info">
+                        <h4>IIBA CBAP Business Analysis</h4>
+                        <p>Udemy • Jan 2021</p>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">📜</div>
+                    <div class="cert-info">
+                        <h4>Kubernetes for DevOps</h4>
+                        <p>Udemy • Feb 2021</p>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">📜</div>
+                    <div class="cert-info">
+                        <h4>Growth Driven Design</h4>
+                        <p>HubSpot • May 2020</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards Section -->
+    <section id="awards">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-label">Recognition</span>
+                <h2>Awards & Achievements</h2>
+            </div>
+            <div class="awards-grid">
+                <div class="award-card">
+                    <div class="award-icon">🏆</div>
+                    <div class="award-title">Pat on the Back Award</div>
+                    <div class="award-org">Tech Mahindra • Jun 2023, Jun 2024</div>
+                    <div class="award-description">Achieved 95% timeline and cost adherence; reduced costs by ~15%</div>
+                </div>
+                <div class="award-card">
+                    <div class="award-icon">⭐</div>
+                    <div class="award-title">Bravo Award</div>
+                    <div class="award-org">Tech Mahindra • Oct 2023</div>
+                    <div class="award-description">Audit MVP for Canada's Largest Freight Railway</div>
+                </div>
+                <div class="award-card">
+                    <div class="award-icon">🎯</div>
+                    <div class="award-title">Project SME Designation</div>
+                    <div class="award-org">Tech Mahindra • Apr 2023</div>
+                    <div class="award-description">Within three months of joining Tech Mahindra</div>
+                </div>
+                <div class="award-card">
+                    <div class="award-icon">🌟</div>
+                    <div class="award-title">Commitment Award</div>
+                    <div class="award-org">Samsung Ads • Dec 2022</div>
+                    <div class="award-description">Exceptional performance during premier week</div>
+                </div>
+                <div class="award-card">
+                    <div class="award-icon">🏅</div>
+                    <div class="award-title">MVP of the Year</div>
+                    <div class="award-org">Panoply Media • Dec 2021</div>
+                    <div class="award-description">Exceptional performance and collaborative efforts</div>
+                </div>
+                <div class="award-card">
+                    <div class="award-icon">📈</div>
+                    <div class="award-title">Promoted Twice in One Year</div>
+                    <div class="award-org">AccesRail • 2019-20</div>
+                    <div class="award-description">Rapid career progression to Product Manager</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="section-container">
+            <div class="contact-content">
+                <div class="contact-text">
+                    <span class="section-label">Get In Touch</span>
+                    <h2>Let's Connect</h2>
+                    <p>
+                        Interested in discussing enterprise transformation, product strategy, 
+                        or potential collaborations? I'd love to hear from you.
+                    </p>
+                    <div class="contact-links">
+                        <a href="mailto:pranshumd@gmail.com" class="contact-link">
+                            <div class="contact-link-icon">✉️</div>
+                            <div class="contact-link-text">
+                                <span>Email</span>
+                                pranshumd@gmail.com
+                            </div>
+                        </a>
+                        <a href="https://www.linkedin.com/in/pranshu-dewal-iima" target="_blank" class="contact-link">
+                            <div class="contact-link-icon">💼</div>
+                            <div class="contact-link-text">
+                                <span>LinkedIn</span>
+                                Connect on LinkedIn
+                            </div>
+                        </a>
+                        <a href="tel:+14385079753" class="contact-link">
+                            <div class="contact-link-icon">📱</div>
+                            <div class="contact-link-text">
+                                <span>Phone</span>
+                                +1 438 507 9753
+                            </div>
+                        </a>
+                        <a href="https://github.com/PranshuDewal" target="_blank" class="contact-link">
+                            <div class="contact-link-icon">💻</div>
+                            <div class="contact-link-text">
+                                <span>GitHub</span>
+                                github.com/PranshuDewal
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <h3>Based in Laval, Quebec</h3>
+                    <p>Canadian Citizen</p>
+                    <a href="mailto:pranshumd@gmail.com" class="btn btn-primary">
+                        <span>Send a Message</span>
+                        <span>→</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            © 2026 Pranshu Mohan Dewal. Built with precision.
+            <a href="https://github.com/PranshuDewal" target="_blank">GitHub</a>
+            <span class="privacy-settings-link" onclick="openPrivacyModal()">| Privacy Settings</span>
+        </p>
+    </footer>
+
+    <script>
+        // =====================================================
+        // COOKIE CONSENT & PRIVACY MANAGEMENT (Quebec Law 25)
+        // =====================================================
+
+        // Google Analytics 4 Measurement ID
+        const GA_MEASUREMENT_ID = 'G-R2MXBEKQMM';
+
+        // Consent storage key
+        const CONSENT_KEY = 'pmd_analytics_consent';
+
+        // Check if user has already made a consent choice
+        function getConsentStatus() {
+            return localStorage.getItem(CONSENT_KEY);
+        }
+
+        // Show cookie consent banner if no choice has been made
+        function initConsentBanner() {
+            const consent = getConsentStatus();
+            if (consent === null) {
+                // No choice made yet - show banner (privacy by default)
+                setTimeout(() => {
+                    document.getElementById('cookieConsent').classList.add('visible');
+                }, 1000);
+            } else if (consent === 'accepted') {
+                // User previously accepted - load analytics
+                loadGoogleAnalytics();
+            }
+            // If consent === 'declined', do nothing (no tracking)
+
+            // Update toggle state in modal
+            const toggle = document.getElementById('analyticsToggle');
+            if (toggle) {
+                toggle.checked = consent === 'accepted';
+            }
+        }
+
+        // Accept consent - enable analytics
+        function acceptConsent() {
+            localStorage.setItem(CONSENT_KEY, 'accepted');
+            document.getElementById('cookieConsent').classList.remove('visible');
+            loadGoogleAnalytics();
+
+            // Update toggle
+            const toggle = document.getElementById('analyticsToggle');
+            if (toggle) toggle.checked = true;
+        }
+
+        // Decline consent - no tracking
+        function declineConsent() {
+            localStorage.setItem(CONSENT_KEY, 'declined');
+            document.getElementById('cookieConsent').classList.remove('visible');
+
+            // Remove any existing GA cookies
+            removeGACookies();
+
+            // Update toggle
+            const toggle = document.getElementById('analyticsToggle');
+            if (toggle) toggle.checked = false;
+        }
+
+        // Save preferences from modal
+        function savePreferences() {
+            const toggle = document.getElementById('analyticsToggle');
+            if (toggle && toggle.checked) {
+                acceptConsent();
+            } else {
+                declineConsent();
+            }
+            closePrivacyModal();
+        }
+
+        // Open privacy modal
+        function openPrivacyModal() {
+            // Update toggle to reflect current state
+            const toggle = document.getElementById('analyticsToggle');
+            const consent = getConsentStatus();
+            if (toggle) {
+                toggle.checked = consent === 'accepted';
+            }
+            document.getElementById('privacyModal').classList.add('visible');
+            document.body.style.overflow = 'hidden';
+        }
+
+        // Close privacy modal
+        function closePrivacyModal() {
+            document.getElementById('privacyModal').classList.remove('visible');
+            document.body.style.overflow = '';
+        }
+
+        // Close modal on overlay click
+        document.addEventListener('DOMContentLoaded', function() {
+            const overlay = document.getElementById('privacyModal');
+            overlay.addEventListener('click', function(e) {
+                if (e.target === overlay) {
+                    closePrivacyModal();
+                }
+            });
+        });
+
+        // Close modal on Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closePrivacyModal();
+            }
+        });
+
+        // Remove Google Analytics cookies
+        function removeGACookies() {
+            const cookies = document.cookie.split(';');
+            const domain = window.location.hostname;
+
+            cookies.forEach(cookie => {
+                const name = cookie.split('=')[0].trim();
+                if (name.startsWith('_ga') || name.startsWith('_gid')) {
+                    document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
+                    document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/; domain=' + domain;
+                    document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/; domain=.' + domain;
+                }
+            });
+        }
+
+        // Load Google Analytics 4 (only after consent)
+        function loadGoogleAnalytics() {
+            // Prevent loading if already loaded
+            if (window.gaLoaded) return;
+
+            // Don't load if using placeholder ID
+            if (GA_MEASUREMENT_ID === 'G-XXXXXXXXXX') {
+                console.log('Google Analytics: Please replace GA_MEASUREMENT_ID with your actual ID');
+                return;
+            }
+
+            // Create and load the gtag.js script
+            const script = document.createElement('script');
+            script.async = true;
+            script.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_MEASUREMENT_ID;
+            document.head.appendChild(script);
+
+            // Initialize gtag
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            window.gtag = gtag;
+            gtag('js', new Date());
+
+            // Configure with privacy-focused settings
+            gtag('config', GA_MEASUREMENT_ID, {
+                'anonymize_ip': true,           // Anonymize IP addresses
+                'cookie_expires': 63072000,     // 2 years max (will be shorter with user settings)
+                'cookie_flags': 'SameSite=Strict;Secure'
+            });
+
+            window.gaLoaded = true;
+        }
+
+        // Initialize consent banner on page load
+        document.addEventListener('DOMContentLoaded', initConsentBanner);
+
+        // =====================================================
+        // EXISTING WEBSITE FUNCTIONALITY
+        // =====================================================
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile menu
+        function toggleMobileMenu() {
+            document.getElementById('mobileNav').classList.toggle('active');
+        }
+
+        function closeMobileMenu() {
+            document.getElementById('mobileNav').classList.remove('active');
+        }
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        // Observe timeline items
+        document.querySelectorAll('.timeline-item').forEach(item => {
+            observer.observe(item);
+        });
+
+        // Observe fade-in elements
+        document.querySelectorAll('.fade-in').forEach(item => {
+            observer.observe(item);
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
