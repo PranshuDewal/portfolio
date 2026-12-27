@@ -1,6 +1,6 @@
 # Pranshu Mohan Dewal - Portfolio Website
 
-A modern, responsive personal portfolio website showcasing my experience as a Technical Product Manager with 16+ years in enterprise SaaS, AI/ML solutions, and digital transformation.
+A modern, responsive personal portfolio website showcasing my 17+ years as a product and technology leader across AdTech, travel distribution, energy, insurance and manufacturing.
 
 ## 🌐 Live Site
 
@@ -39,9 +39,9 @@ This site is designed for GitHub Pages. Site live at `https://PranshuDewal.githu
 ## 📫 Contact
 
 - **Email**: pranshumd@gmail.com
-- **LinkedIn**: [linkedin.com/in/pranshu-2684261b](https://www.linkedin.com/in/pranshu-2684261b)
+- **LinkedIn**: [linkedin.com/in/pranshu-dewal-iima](https://www.linkedin.com/in/pranshu-dewal-iima)
 - **GitHub**: [github.com/PranshuDewal](https://github.com/PranshuDewal)
 
 ## 📄 License
 
-© 2025 Pranshu Mohan Dewal. All rights reserved.
+© 2026 Pranshu Mohan Dewal. All rights reserved.
